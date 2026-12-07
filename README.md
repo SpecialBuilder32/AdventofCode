@@ -1,3 +1,4 @@
-Special's solution repo for Advent of Code 2025!
+Special's solution repo for Advent of Code 2026!
 
-I'm trying UV for the first time on a personal project to better archive which library versions I wind up relying on.. for fun I guess. 
+Using the same UV setup as last year, since I'll likely use the same libraries. 
+I'm also updating to python 3.14 and taking this as an opportunity to use new syntax or features
